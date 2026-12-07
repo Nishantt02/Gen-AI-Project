@@ -6,7 +6,7 @@ import dotenv from "dotenv"
 dotenv.config()
 const port = process.env.PORT || 3000;
 app.get('/', (req, res) => {
-    res.send('Hello, World!');
+    res.send('Hello, World!', `  and cors allowed origins are: ${process.env.VITE_BASE_URL}`);
   });
 
 app.listen(port, () => {
