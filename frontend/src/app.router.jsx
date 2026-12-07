@@ -5,16 +5,16 @@ import Home from './features/pages/Home.jsx'
 import Protected from './features/components/Proctedroute.jsx';
 import Interview from "./features/pages/Interview.jsx";
 
- export const router=createBrowserRouter([
+export const router=createBrowserRouter([
+    {
+        path:"/",
+        element:<Register/>
+    },
     {
         path:'/login',
         element:<Login/>
     },{
         path:"/register",
-        element:<Register/>
-    },
-    {
-        path:"/",
         element:<Register/>
     },
     {
